@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Revive Cyber Cafe | الرئيسية</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="Style.css">
+    </head>
+
+    <body>
+
+        <header class="site-header">
+            <div class="container header-content">
+                <a href="Index.html" class="brand">
+                    <img src="Logo.jpeg" alt="شعار Revive Cyber Cafe" class="logo">
+                    <span class="brand-name">Revive Cyber Cafe</span>
+                </a>
+
+                <nav class="main-nav" aria-label="القائمة الرئيسية">
+                    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة"
+                        aria-expanded="false">☰</button>
+                    <ul class="nav-links" id="navLinks">
+                        <li><a href="Index.html" class="active">الرئيسية</a></li>
+                        <li><a href="About.html">نبذة عنا</a></li>
+                        <li><a href="Contact.html">للتواصل</a></li>
+                    </ul>
+                </nav>
+
+                <button class="theme-toggle" id="themeToggle" aria-label="تبديل المظهر">الوضع الفاتح</button>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero reveal">
+                <div class="container hero-grid">
+                    <div class="hero-text">
+                        <span class="badge">أفضل تجمع للاعبين والاستراحة</span>
+                        <h1>عالمك الحديث للألعاب والاستراحة</h1>
+                        <p>
+                            مرحباً بك في <strong>Revive Cyber Cafe</strong>، وجهتك المثالية للاستمتاع بأحدث ألعاب
+                            الـ PC Gaming و PlayStation وألعاب الطاولة (Board Games)، مع مشروبات، أكلات سريعة،
+                            وحلويات خفيفة، وغرفتين VIP خاصة.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="About.html" class="btn btn-primary">تعرّف علينا أكثر</a>
+                            <a href="Contact.html" class="btn btn-outline">احجز غرفتك الآن</a>
+                        </div>
+
+                        <div class="stats-row">
+                            <div class="stat-box">
+                                <strong>+30</strong>
+                                <span>جهاز ألعاب</span>
+                            </div>
+                            <div class="stat-box">
+                                <strong>2</strong>
+                                <span>غرفة VIP</span>
+                            </div>
+                            <div class="stat-box">
+                                <strong>24/7</strong>
+                                <span>أجواء متواصلة</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero-media">
+                        <img src="Promo.jpeg" alt="إعلان Revive Cyber Cafe - هسه تگدر تلعبها برفايف" class="promo-img">
+                    </div>
+                </div>
+            </section>
+
+            <section class="section reveal">
+                <div class="container">
+                    <h2 class="section-title">استكشف خدماتنا</h2>
+
+                    <div class="tabs-controls" role="tablist">
+                        <button class="tab-btn active" data-tab="games">الألعاب والأجهزة</button>
+                        <button class="tab-btn" data-tab="vip">غرف الـ VIP</button>
+                        <button class="tab-btn" data-tab="cafe">الكوفي والمنيو</button>
+                    </div>
+
+                    <div class="tab-panel active" id="tab-games">
+                        <div class="cards-grid-3">
+                            <article class="card metallic">
+                                <h3>صالة PC Gaming</h3>
+                                <p>أجهزة بمواصفات عالية، شاشات سريعة، وماوسات وكيبوردات احترافية لأداء تنافسي.</p>
+                            </article>
+                            <article class="card metallic">
+                                <h3>منطقة PlayStation</h3>
+                                <p>جلسات مريحة مع أصدقائك وأحدث الألعاب الرياضية وألعاب القصة والتحديات.</p>
+                            </article>
+                            <article class="card metallic">
+                                <h3>Board Games</h3>
+                                <p>تشكيلة ممتعة من ألعاب الطاولة للجمعات الهادئة والتحديات الجماعية الذكية.</p>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="tab-panel" id="tab-vip">
+                        <div class="cards-grid-2">
+                            <article class="card metallic">
+                                <h3>غرفة Valhalla</h3>
+                                <p>غرفة VIP مخصصة للفرق والأصدقاء، خصوصية عالية، وتبريد وإضاءة مريحة لجلسات طويلة.</p>
+                            </article>
+                            <article class="card metallic">
+                                <h3>غرفة Nuke Town</h3>
+                                <p>غرفة VIP بتصميم حماسي وأجواء تنافسية مثالية للبطولات المصغرة وتحديات السكوادات.</p>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="tab-panel" id="tab-cafe">
+                        <div class="cards-grid-3">
+                            <article class="card metallic">
+                                <h3>مشروبات باردة وساخنة</h3>
+                                <p>قهوة، موهيتو، عصائر منعشة ومشروبات طاقة تخليك مصحصح وقت اللعب.</p>
+                            </article>
+                            <article class="card metallic">
+                                <h3>أكلات سريعة بسيطة</h3>
+                                <p>سناكات ووجبات خفيفة وسريعة التحضير ما تعطّلك عن الگيمِنگ تَايم.</p>
+                            </article>
+                            <article class="card metallic">
+                                <h3>حلويات سريعة</h3>
+                                <p>قطع حلوى وخيارات سريعة ومناسبة ويَّ القهوة أو العصير.</p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section reveal">
+                <div class="container narrow">
+                    <h2 class="section-title">أسئلة سريعة عن الكوفي</h2>
+                    <div class="accordion">
+                        <div class="accordion-item">
+                            <button class="accordion-trigger">شنو الفرق بين غرفة Valhalla و Nuke Town؟</button>
+                            <div class="accordion-content">
+                                <p>الغرفتين VIP وبخصوصية كاملة، لكن كل وحدة إلها تصميم وأجواء مختلفة تناسب ذوق فريقك.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-trigger">هل أگدر أحجز الغرفة مسبقاً؟</button>
+                            <div class="accordion-content">
+                                <p>إي طبعاً، تگدر تدخل لصفحة "للتواصل" وترسل لنا رسالة بموعد الحجز وعدد الأشخاص.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-trigger">أكو أكل ومشروبات داخل الكوفي؟</button>
+                            <div class="accordion-content">
+                                <p>نعم، نوفر مشروبات باردة وساخنة، أكلات سريعة بسيطة، وحلويات خفيفة طوال فترة تواجدك.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <p>© 2026 Revive Cyber Cafe. جميع الحقوق محفوظة.</p>
+            </div>
+        </footer>
+
+        <script src="Revive_Script.js"></script>
+    </body>
+
+</html>

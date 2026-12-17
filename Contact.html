@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Revive Cyber Cafe | للتواصل</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="Style.css">
+    </head>
+
+    <body>
+
+        <header class="site-header">
+            <div class="container header-content">
+                <a href="Index.html" class="brand">
+                    <img src="Logo.jpeg" alt="شعار Revive Cyber Cafe" class="logo">
+                    <span class="brand-name">Revive Cyber Cafe</span>
+                </a>
+
+                <nav class="main-nav" aria-label="القائمة الرئيسية">
+                    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة"
+                        aria-expanded="false">☰</button>
+                    <ul class="nav-links" id="navLinks">
+                        <li><a href="Index.html">الرئيسية</a></li>
+                        <li><a href="About.html">نبذة عنا</a></li>
+                        <li><a href="Contact.html" class="active">للتواصل</a></li>
+                    </ul>
+                </nav>
+
+                <button class="theme-toggle" id="themeToggle" aria-label="تبديل المظهر">الوضع الفاتح</button>
+            </div>
+        </header>
+
+        <main>
+            <section class="section reveal">
+                <div class="container contact-grid">
+                    <div>
+                        <h1>تواصل معنا</h1>
+                        <p>إذا كان لديك استفسار عن الحجوزات أو غرف الـ VIP (Valhalla و Nuke Town)، أرسل لنا رسالة
+                            مباشرة.</p>
+
+                        <form id="contactForm" class="contact-form metallic" novalidate>
+                            <div class="form-group">
+                                <label for="fullName">الاسم الكامل</label>
+                                <input type="text" id="fullName" name="fullName" placeholder="أدخل اسمك" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">البريد الإلكتروني</label>
+                                <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">الموضوع</label>
+                                <input type="text" id="subject" name="subject" placeholder="مثال: حجز غرفة Valhalla"
+                                    required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">الرسالة</label>
+                                <textarea id="message" name="message" rows="4" placeholder="اكتب رسالتك هنا..."
+                                    required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">إرسال الرسالة</button>
+                            <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+                        </form>
+                    </div>
+
+                    <aside class="contact-info card metallic">
+                        <h2>معلومات الاتصال</h2>
+                        <p><strong>العنوان:</strong> بابل - شارع 40 - مجاور معهد التاج</p>
+                        <p><strong>رقم الهاتف:</strong> ما أتذَكَّرة للأمانة </p>
+                        <p><strong>البريد الإلكتروني:</strong> info@revivecafe.com</p>
+                        <p><strong>أوقات العمل:</strong> يومياً </p>
+                    </aside>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <p>© 2026 Revive Cyber Cafe. جميع الحقوق محفوظة.</p>
+            </div>
+        </footer>
+
+        <script src="Revive_Script.js"></script>
+    </body>
+
+</html>
